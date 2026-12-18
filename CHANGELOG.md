@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.3] - 2026-12-18
+
+### Security
+
+- Use Go 1.27.5 to fix GO-2026-7038 in `encoding/json`, GO-2026-7049 and GO-2026-7051 in `net/http`, and GO-2026-7052 in `net/http/internal/http2`.
+
 ## [1.5.2] - 2026-11-17
 
 - Handle unavailable Docker and VM services and distinguish them from empty inventories. Validate reads against the Unraid API 4.37.12 schema.
